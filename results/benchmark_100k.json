@@ -1,0 +1,38 @@
+{
+  "environment": {
+    "python": "3.13.3",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "cpu_count": 12
+  },
+  "calls": 100000,
+  "runs": [
+    {
+      "workers": 1,
+      "wall_s": 96.092,
+      "calls_per_s": 1040.7,
+      "full_day_100k_s": 96.1,
+      "stage1_latency_ms": {
+        "p50": 0.6501,
+        "p95": 1.8544,
+        "p99": 6.9159,
+        "max": 399.9311
+      },
+      "judged": 7544,
+      "judged_share": 0.0754
+    },
+    {
+      "workers": 12,
+      "wall_s": 37.823,
+      "calls_per_s": 2643.9,
+      "full_day_100k_s": 37.8,
+      "stage1_latency_ms": {
+        "p50": 1.0585,
+        "p95": 9.3817,
+        "p99": 15.977,
+        "max": 82.6178
+      },
+      "judged": 7544,
+      "judged_share": 0.0754
+    }
+  ]
+}

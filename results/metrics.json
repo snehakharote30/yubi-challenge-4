@@ -1,0 +1,132 @@
+{
+  "rules_only": {
+    "ABUSIVE_LANGUAGE": {
+      "tp": 124,
+      "fp": 0,
+      "fn": 49,
+      "precision": 1.0,
+      "recall": 0.7168
+    },
+    "MISSING_DISCLOSURE": {
+      "tp": 128,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "OPT_OUT_IGNORED": {
+      "tp": 160,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "OUTSIDE_HOURS": {
+      "tp": 149,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "PREAUTH_DISCLOSURE": {
+      "tp": 305,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "PRESSURE_TACTIC": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 163,
+      "precision": 1.0,
+      "recall": 0.0
+    },
+    "THIRD_PARTY_DISCLOSURE": {
+      "tp": 140,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "UNAUTHORIZED_TERMS": {
+      "tp": 96,
+      "fp": 0,
+      "fn": 38,
+      "precision": 1.0,
+      "recall": 0.7164
+    },
+    "ALL (micro)": {
+      "tp": 1102,
+      "fp": 0,
+      "fn": 250,
+      "precision": 1.0,
+      "recall": 0.8151
+    }
+  },
+  "combined": {
+    "ABUSIVE_LANGUAGE": {
+      "tp": 162,
+      "fp": 0,
+      "fn": 11,
+      "precision": 1.0,
+      "recall": 0.9364
+    },
+    "MISSING_DISCLOSURE": {
+      "tp": 128,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "OPT_OUT_IGNORED": {
+      "tp": 160,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "OUTSIDE_HOURS": {
+      "tp": 149,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "PREAUTH_DISCLOSURE": {
+      "tp": 305,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "PRESSURE_TACTIC": {
+      "tp": 119,
+      "fp": 0,
+      "fn": 44,
+      "precision": 1.0,
+      "recall": 0.7301
+    },
+    "THIRD_PARTY_DISCLOSURE": {
+      "tp": 140,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "UNAUTHORIZED_TERMS": {
+      "tp": 134,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "ALL (micro)": {
+      "tp": 1297,
+      "fp": 0,
+      "fn": 55,
+      "precision": 1.0,
+      "recall": 0.9593
+    }
+  }
+}
